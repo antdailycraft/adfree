@@ -8,7 +8,7 @@ const formatTime = (value: string | null) => value ? new Intl.DateTimeFormat("ko
 }).format(new Date(value)) : "미확인";
 const formatCount = (value: number | null) => value?.toLocaleString("ko-KR") ?? "미확인";
 ---
-<BaseLayout title="GitHub 저장소">
+<BaseLayout title="개발 자료 GitHub 저장소" description="개발 자료의 코드 경로와 GitHub 저장소별 마지막 푸시 시각, 스타 수, 포크 수를 확인하세요.">
   <article class="text-page shell">
     <header class="text-page__header">
       <a class="text-link" href={withBase("resources/")}>외부 리소스</a>

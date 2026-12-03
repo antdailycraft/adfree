@@ -21,7 +21,7 @@ const sourceConfirmed = app.sourceStatus === "confirmed";
 const media = appMedia[app.slug];
 ---
 
-<BaseLayout title={app.name} description={`${app.name} 다운로드 경로와 Adfree 검증 상태`}>
+<BaseLayout title={`${app.name} 다운로드 경로와 검증 기록`} description={`${app.name} — ${app.summary.split("\n")[0]} ${sourceConfirmed ? "공식 출처 확인" : "출처 검토 중"} · 다운로드 경로와 Windows 설치 검증 상태를 확인하세요.`}>
   <article class="detail-page shell">
     <nav class="breadcrumb" aria-label="현재 위치">
       <a href={withBase()}>홈</a><span aria-hidden="true">/</span><a href={`${withBase("apps/")}?category=${app.category}#catalog`}>{categoryById[app.category].label}</a><span aria-hidden="true">/</span><span aria-current="page">{app.name}</span>
